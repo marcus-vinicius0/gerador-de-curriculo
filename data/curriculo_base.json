@@ -1,0 +1,191 @@
+{
+  "perfil": "Estudante de tecnologia com experiência em desenvolvimento de software e análise de dados, com interesse em soluções escaláveis e boas práticas de engenharia.",
+
+  "tecnologias": {
+    "engenharia_dados": ["Python", "PySpark", "SQL"],
+    "backend": ["Python", "Java", "Kotlin", "PHP"],
+    "cloud": ["AWS", "Docker"],
+    "banco_dados": ["PostgreSQL"],
+    "frontend": ["HTML", "CSS", "JavaScript"]
+  },
+
+  "soft_skills": [
+    "trabalho em equipe",
+    "comunicação",
+    "organização",
+    "proatividade",
+    "aprendizado contínuo",
+    "responsabilidade"
+  ],
+
+  "projetos": [
+    {
+      "id": "proj_data_lake",
+      "nome": "Pipeline de Dados em Nuvem",
+      "descricao": "Construção de pipeline de dados em ambiente cloud com ingestão, processamento e modelagem para análise",
+      "tecnologias": [
+        "Python",
+        "AWS",
+        "Amazon S3",
+        "AWS Lambda",
+        "AWS Glue",
+        "Spark",
+        "Docker"
+      ],
+      "topicos": [
+        "engenharia de dados",
+        "pipeline de dados",
+        "ETL",
+        "data lake",
+        "processamento distribuído",
+        "modelagem de dados",
+        "cloud computing"
+      ],
+      "features": [
+        "ingestão de dados a partir de arquivos e APIs",
+        "armazenamento em camadas",
+        "processamento e transformação de dados",
+        "padronização e limpeza de dados",
+        "modelagem para análise",
+        "visualização de dados em dashboards"
+      ],
+      "diferenciais": [
+        "arquitetura moderna de dados",
+        "pipeline completo de ponta a ponta",
+        "integração de múltiplas fontes",
+        "foco em boas práticas de engenharia"
+      ],
+      "area": ["dados", "cloud"],
+      "nivel": "avancado",
+      "peso": 5,
+      "algoritmos": [],
+      "contexto": [
+        "projeto prático com foco em engenharia de dados"
+      ],
+      "link": "https://github.com/seu-usuario/projeto-exemplo"
+    },
+
+    {
+      "id": "proj_sistema_java",
+      "nome": "Sistema de Gestão em Java",
+      "descricao": "Desenvolvimento de sistema com regras de negócio utilizando programação orientada a objetos",
+      "tecnologias": ["Java", "POO"],
+      "topicos": [
+        "programação orientada a objetos",
+        "modelagem de sistemas",
+        "regras de negócio"
+      ],
+      "features": [
+        "cadastro e gerenciamento de entidades",
+        "operações básicas do sistema",
+        "consulta de dados",
+        "validação de regras de negócio"
+      ],
+      "diferenciais": [
+        "uso de conceitos de POO",
+        "organização modular do código",
+        "aplicação de boas práticas"
+      ],
+      "area": ["backend"],
+      "nivel": "intermediario",
+      "peso": 2,
+      "algoritmos": [],
+      "contexto": [],
+      "link": "https://github.com/seu-usuario/projeto-exemplo"
+    },
+
+    {
+      "id": "proj_grafos",
+      "nome": "Otimização de Rotas com Grafos",
+      "descricao": "Modelagem de problema utilizando grafos e algoritmos de menor caminho",
+      "tecnologias": ["Java", "Estruturas de Dados", "Grafos"],
+      "topicos": [
+        "teoria dos grafos",
+        "algoritmos de menor caminho",
+        "otimização",
+        "modelagem computacional"
+      ],
+      "features": [
+        "representação de grafos com vértices e arestas",
+        "definição de pesos",
+        "cálculo de menor caminho",
+        "análise de distâncias"
+      ],
+      "diferenciais": [
+        "uso de algoritmo clássico",
+        "foco em eficiência",
+        "resolução de problema computacional"
+      ],
+      "algoritmos": ["Dijkstra"],
+      "area": ["algoritmos"],
+      "nivel": "intermediario",
+      "peso": 4,
+      "contexto": [
+        "projeto acadêmico"
+      ],
+      "link": "https://github.com/seu-usuario/projeto-exemplo"
+    },
+
+    {
+      "id": "proj_web",
+      "nome": "Aplicação Web de Cadastro e Consulta",
+      "descricao": "Desenvolvimento de aplicação web com funcionalidades de cadastro, listagem e gerenciamento de dados",
+      "tecnologias": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PHP",
+        "MySQL"
+      ],
+      "topicos": [
+        "desenvolvimento web",
+        "full stack",
+        "CRUD",
+        "integração com banco de dados"
+      ],
+      "features": [
+        "cadastro e autenticação de usuários",
+        "operações CRUD",
+        "interface interativa",
+        "integração com banco de dados",
+        "filtros e buscas"
+      ],
+      "diferenciais": [
+        "organização cliente-servidor",
+        "uso de requisições assíncronas",
+        "boas práticas de segurança"
+      ],
+      "area": ["web", "backend"],
+      "nivel": "intermediario",
+      "peso": 3,
+      "algoritmos": [],
+      "contexto": [
+        "projeto acadêmico"
+      ],
+      "link": "https://seu-projeto-exemplo.com"
+    }
+  ],
+
+  "experiencias": [
+    {
+      "titulo": "Estagiário de Desenvolvimento de Software",
+      "atividades": [
+        "Desenvolvimento e manutenção de aplicações",
+        "Implementação de funcionalidades",
+        "Correção de bugs",
+        "Manipulação de banco de dados"
+      ],
+      "tecnologias": ["Java", "Kotlin", "SQL"]
+    },
+    {
+      "titulo": "Estagiário de Dados",
+      "atividades": [
+        "Criação e manutenção de pipelines de dados",
+        "Processamento e análise de dados",
+        "Uso de ferramentas em nuvem",
+        "Apoio na geração de relatórios"
+      ],
+      "tecnologias": ["Python", "SQL", "PySpark", "Docker", "AWS"]
+    }
+  ]
+}

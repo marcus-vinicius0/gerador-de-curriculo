@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+
+<style>
+@page {
+    size: A4;
+}
+
+body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    margin: 0;
+}
+
+/* Área principal */
+main {
+    margin: 0;
+}
+
+/* Parágrafos e listas */
+p, li {
+    font-size: 12pt;
+    font-weight: 549; /* seminegrito */
+    margin: 4px 0;
+}
+
+/* Títulos */
+h1, h2 {
+    font-weight: 700; /* negrito */
+}
+
+h1, h2 {
+    font-size: 18pt;
+    margin-bottom: 5px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    border-bottom: 1px solid #000;
+}
+
+/* Listas */
+ul {
+    margin-left: 15px;
+}
+
+/* Seções */
+section {
+    margin-bottom: 10px;
+}
+
+/* Header */
+header {
+    margin-bottom: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<main>
+
+<header>
+    <h1>Fulano</h1>
+    <p>
+        email@gmal.com | (XX) XXXXXXXXXX | Cidade - UF <br>
+        LinkedIn: <a href="">@usuario</a> | GitHub: <a href="">usuarioGit</a>
+    </p>
+</header>
+
+<section>
+    <h2>Perfil</h2>
+    <p>{{perfil}}</p>
+</section>
+
+<section>
+    <h2>Skills</h2>
+
+    <p><strong>Tecnologias:</strong></p>
+    {{tecnologias}}
+
+    <br>
+    <p><strong>Competências:</strong></p>
+    <p>{{soft_skills}}</p>
+</section>
+
+<section>
+    <h2>Projetos</h2>
+    {{projetos}}
+</section>
+
+<section>
+    <h2>Experiência Profissional</h2>
+    {{experiencias}}
+</section>
+
+<section>
+    <h2>Formação e Certificações</h2>
+
+    <p>
+        <strong>Universidade</strong> - 
+        Bacharelado em XXXXXXXX – Xº período
+    </p>
+
+    <p>
+        <strong>Certificação</strong>
+        XXXXXXXXXXXX
+    </p>
+
+    <p>
+        <strong>Idiomas</strong>
+        Inglês – Intermediário
+    </p>
+</section>
+
+</main>
+
+</body>
+</html>

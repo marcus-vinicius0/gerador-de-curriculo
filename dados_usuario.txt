@@ -1,5 +1,0 @@
-Nome: Marcus Vinicius
-Curso: Ciência da Computação
-Skills: Python, C, SQL
-Experiência: Projeto de sistemas distribuídos com Python e MQTT
-Projetos: Key-Value Store com gRPC
